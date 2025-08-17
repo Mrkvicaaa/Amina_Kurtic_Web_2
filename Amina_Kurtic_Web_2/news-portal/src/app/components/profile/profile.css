@@ -1,0 +1,79 @@
+/* Container za centriranje forme */
+.form-container {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Stil za labele i input polja */
+form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  transition: border-color 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+/* Dugmad */
+form button,
+button {
+  display: inline-block;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover,
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Poruka ispod forme */
+p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Lista u admin konzoli */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #eef4fa;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li button {
+  margin: 0;
+}

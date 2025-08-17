@@ -1,0 +1,18 @@
+<h2>Moj profil</h2>
+<p><strong>Korisničko ime:</strong> {{ korisnik.korisnickoIme }}</p>
+<p><strong>Email:</strong> {{ korisnik.email }}</p>
+<p><strong>Datum kreiranja:</strong> {{ korisnik.created_at }}</p>
+<p><strong>Šifra:</strong> ********</p>
+
+<hr>
+
+<h3>Zahtjev za promjenu šifre</h3>
+<form (ngSubmit)="zahtjevPromjena()">
+  <label>Stara šifra:
+    <input type="password" [(ngModel)]="staraSifra" name="staraSifra" required>
+  </label>
+  <label>Nova šifra:
+    <input type="password" [(ngModel)]="novaSifra" name="novaSifra" required>
+  </label>
+  <button type="submit">Pošalji zahtjev</button>
+</form>

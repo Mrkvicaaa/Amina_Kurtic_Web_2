@@ -1,0 +1,16 @@
+<div class="form-container">
+  <h2>Dodaj novu vijest</h2>
+  <form (ngSubmit)="dodajVijest()" #form="ngForm">
+    <label>Naslov:
+      <input name="naslov" [(ngModel)]="naslov" required />
+    </label>
+    <label>Kratak opis:
+      <textarea name="kratakOpis" [(ngModel)]="kratakOpis" required></textarea>
+    </label>
+    <label>Slika:
+      <input type="file" (change)="onFileChange($event)" />
+    </label>
+    <button type="submit">Dodaj vijest</button>
+  </form>
+  <p *ngIf="poruka">{{ poruka }}</p>
+</div>

@@ -1,0 +1,17 @@
+<h2>Admin zahtjevi</h2>
+
+<h3>Zahtjevi za odobrenje korisnika</h3>
+<ul>
+  <li *ngFor="let user of pendingUsers">
+    {{ user.korisnicko_ime }} ({{ user.email }})
+    <button (click)="odobriKorisnika(user.id)">Odobri korisnika</button>
+  </li>
+</ul>
+
+<h3>Zahtjevi za promjenu šifre</h3>
+<ul>
+  <li *ngFor="let req of passwordRequests">
+    {{ req.korisnicko_ime }} ({{ req.email }})
+    <button (click)="odobriSifru(req.id)">Odobri promjenu</button>
+  </li>
+</ul>

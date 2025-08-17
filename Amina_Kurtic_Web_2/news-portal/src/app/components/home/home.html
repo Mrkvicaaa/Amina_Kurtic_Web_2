@@ -1,0 +1,16 @@
+<h1>Vijesti</h1>
+
+<input type="text" placeholder="Pretraga vijesti..." (input)="onSearch($event)" />
+
+<label for="datum">Filtriraj po datumu:</label>
+<input type="date" id="datum" (change)="onDateFilter($event)" />
+
+<div class="news-container">
+  <div class="news-card" *ngFor="let vijest of filtriraneVijesti">
+    <a [routerLink]="['/news', vijest.id]">
+      <img *ngIf="vijest.slika" [src]="'http://localhost/news-api/' + vijest.slika"
+           alt="slika" />
+      <h3>{{ vijest.naslov }}</h3>
+    </a>
+  </div>
+</div>

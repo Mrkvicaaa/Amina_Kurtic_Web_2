@@ -1,0 +1,14 @@
+<div *ngIf="vijest">
+  <h2>{{ vijest.naslov }}</h2>
+
+  <img *ngIf="vijest.slika"
+       [src]="'http://localhost/news-api/' + vijest.slika"
+       alt="slika"
+       style="max-width: 600px; width: 100%; margin-bottom: 15px;">
+
+  <div style="font-size: 1.1em; line-height: 1.6; text-align: justify; margin-bottom: 10px;">
+    {{ vijest.opis }}
+  </div>
+
+  <small style="color: #777;">Objavljeno: {{ vijest.datum }}</small>
+</div>

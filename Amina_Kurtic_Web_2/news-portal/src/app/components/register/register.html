@@ -1,0 +1,24 @@
+<div class="form-container">
+  <h2>Registracija</h2>
+  <form (ngSubmit)="onSubmit()" #form="ngForm" ngForm>
+    <label>Ime:
+      <input name="ime" [(ngModel)]="ime" required />
+    </label>
+    <label>Prezime:
+      <input name="prezime" [(ngModel)]="prezime" required />
+    </label>
+    <label>Korisničko ime:
+      <input name="korisnickoIme" [(ngModel)]="korisnickoIme" required />
+    </label>
+    <label>Email:
+      <input name="email" [(ngModel)]="email" required type="email" />
+    </label>
+    <label>Šifra:
+      <input name="sifra" [(ngModel)]="sifra" required type="password" />
+    </label>
+    <label>Potvrda šifre:
+      <input name="potvrdaSifre" [(ngModel)]="potvrdaSifre" required type="password" />
+    </label>
+    <button type="submit">Registruj se</button>
+  </form>
+</div>

@@ -1,0 +1,12 @@
+<div class="form-container">
+  <h2>Prijava</h2>
+  <form (ngSubmit)="onLogin()" #form="ngForm">
+    <label>Korisničko ime:
+      <input name="korisnickoIme" [(ngModel)]="korisnickoIme" required />
+    </label>
+    <label>Šifra:
+      <input name="sifra" [(ngModel)]="sifra" type="password" required />
+    </label>
+    <button type="submit">Prijavi se</button>
+  </form>
+</div>

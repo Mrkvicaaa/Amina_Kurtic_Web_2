@@ -1,0 +1,48 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #004080;
+  padding: 10px 20px;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #ffcc00;
+}
+
+nav .nav-left {
+  display: flex;
+  align-items: center;
+}
+
+nav .nav-right {
+  display: flex;
+  align-items: center;
+}
+
+nav .profile-icon {
+  width: 35px;
+  height: 35px;
+  background-color: white;
+  color: #004080;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 15px;
+}
+
+nav .profile-icon:hover {
+  background-color: #ffcc00;
+  color: #004080;
+}

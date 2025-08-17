@@ -1,0 +1,21 @@
+<nav>
+  <div class="nav-left">
+    <span style="font-size: 1.5em; font-weight: bold;">News Portal</span>
+    <a routerLink="/">Početna</a>
+    <a routerLink="/login" *ngIf="!jePrijavljen()">Login</a>
+    <a routerLink="/register" *ngIf="!jePrijavljen()">Registracija</a>
+    <a routerLink="/admin-news" *ngIf="jeAdmin()">Admin Console</a>
+    <a routerLink="/admin-requests" *ngIf="jeAdmin()">Zahtjevi</a>
+  </div>
+  <div class="nav-right">
+    <div class="profile-icon" *ngIf="jePrijavljen() && !jeAdmin()" (click)="router.navigate(['/profile'])">
+  👤
+</div>
+
+    <button (click)="logout()" *ngIf="jePrijavljen()" style="margin-left: 10px;">Logout</button>
+  </div>
+</nav>
+
+<hr>
+
+<router-outlet></router-outlet>
